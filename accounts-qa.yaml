@@ -1,0 +1,16 @@
+#spring:
+#  config:
+#    activate:
+#      on-profile: "qa"
+
+build:
+  version: "2.0"
+
+accounts:
+  message: "Welcome to MyBank accounts related QAL APIs"
+  contactDetails:
+    name: "Nilesh Thite - QA Lead"
+    email: "test_QA@test.com"
+  onCallSupport:
+    - (555) 555-1324
+    - (555) 523-1325
