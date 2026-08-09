@@ -10,7 +10,7 @@ accounts:
   message: "Welcome to MyBank accounts related Prod APIs"
   contactDetails:
     name: "Nilesh Thite 2- Manager"
-    email: "{cipher}e004ad50e6f8c770a085ddb2f3c1c00e2d8db8206286933acfb8babb0f31a953852808381571838f8d32a615954ea299"
+    email: "{cipher}444f1b847c4c0798f955fea807494c0df8ff85d4ecd3373d08a81700dc74235c3856bf97e931c463e6ab54acf9909335"
   onCallSupport:
     - (555) 555-1324
     - (555) 523-1325
