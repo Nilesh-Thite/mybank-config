@@ -7,7 +7,7 @@ build:
   version: "1.0"
 
 loans:
-  message: "Welcome to MyBank loans related Production APIs"
+  message: "Welcome to MyBank loans related PROD APIs"
   contactDetails:
     name: "Nilesh Thite - Manager"
     email: "test_prod@test.com"
