@@ -7,7 +7,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to MyBank accounts related Prod APIs"
+  message: "Welcome to MyBank accounts related Production APIs"
   contactDetails:
     name: "Nilesh Thite 2- Manager"
     email: "{cipher}444f1b847c4c0798f955fea807494c0df8ff85d4ecd3373d08a81700dc74235c3856bf97e931c463e6ab54acf9909335"
