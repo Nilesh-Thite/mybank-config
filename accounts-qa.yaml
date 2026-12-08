@@ -7,7 +7,7 @@ build:
   version: "2.0"
 
 accounts:
-  message: "Welcome to MyBank accounts related QAL APIs"
+  message: "Welcome to MyBank accounts related Docker QAL APIs"
   contactDetails:
     name: "Nilesh Thite - QA Lead"
     email: "test_QA@test.com"
